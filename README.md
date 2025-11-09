@@ -152,15 +152,15 @@ graph TB
     RG -->|8. generate JSON| JSON
     RG -->|9. print summary| CLI
 
-    style CLI fill:#e1f5ff
-    style GS fill:#fff4e1
-    style SA fill:#fff4e1
-    style RG fill:#fff4e1
-    style LC fill:#ff6b9d,stroke:#c2185b,stroke-width:3px
-    style LLM fill:#ffe1f5
-    style REPO fill:#e8f5e9
-    style TMP fill:#e8f5e9
-    style JSON fill:#e8f5e9
+    style CLI fill:#e1f5ff,stroke:#01579b,stroke-width:2px,color:#000
+    style GS fill:#fff4e1,stroke:#e65100,stroke-width:2px,color:#000
+    style SA fill:#fff4e1,stroke:#e65100,stroke-width:2px,color:#000
+    style RG fill:#fff4e1,stroke:#e65100,stroke-width:2px,color:#000
+    style LC fill:#ff6b9d,stroke:#c2185b,stroke-width:3px,color:#000
+    style LLM fill:#ffe1f5,stroke:#c2185b,stroke-width:2px,color:#000
+    style REPO fill:#e8f5e9,stroke:#2e7d32,stroke-width:2px,color:#000
+    style TMP fill:#e8f5e9,stroke:#2e7d32,stroke-width:2px,color:#000
+    style JSON fill:#e8f5e9,stroke:#2e7d32,stroke-width:2px,color:#000
 ```
 
 ### Data Flow
