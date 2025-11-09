@@ -1,0 +1,59 @@
+{
+  "repository": "https://github.com/AlibabaP8Developer/JavaStudy",
+  "commits_scanned": 5,
+  "total_findings": 2,
+  "results": [
+    {
+      "commit_hash": "c6a6272d01644b7eb816bab23b3441958ac2ec0f",
+      "commit_message": "算法、Java17",
+      "author": "Edwin",
+      "date": "2024-01-07T16:18:24+08:00",
+      "findings": []
+    },
+    {
+      "commit_hash": "88b8f0731b24f17319a55fafee2a7e3cd45e1d93",
+      "commit_message": "算法、Java17",
+      "author": "Edwin",
+      "date": "2023-11-05T12:17:11+08:00",
+      "findings": []
+    },
+    {
+      "commit_hash": "233fcd8d14f6256df8177fed485e817066a60957",
+      "commit_message": "算法",
+      "author": "Edwin",
+      "date": "2023-10-15T17:44:54+08:00",
+      "findings": []
+    },
+    {
+      "commit_hash": "905dccf608ab0be001e97620a773a015190788a8",
+      "commit_message": "算法",
+      "author": "Edwin",
+      "date": "2023-10-12T21:09:55+08:00",
+      "findings": []
+    },
+    {
+      "commit_hash": "de165994177afb4da8d12f6b7f48f9e7f71d6b79",
+      "commit_message": "算法",
+      "author": "Edwin",
+      "date": "2023-10-07T06:46:44+08:00",
+      "findings": [
+        {
+          "finding_type": "API_KEY",
+          "file_path": "src/main/java/com/xiaomi/brake/Constants.java",
+          "line_number": 5,
+          "snippet": "public static final String OPENAI_TOKEN= \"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\";",
+          "confidence": "high",
+          "rationale": "Hardcoded OpenAI API key with the typical 'sk-' prefix and length, embedded directly in source code."
+        },
+        {
+          "finding_type": "API_KEY",
+          "file_path": "src/main/java/com/xiaomi/brake/GPTApiClient.java",
+          "line_number": 12,
+          "snippet": "String apiKey = \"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\";",
+          "confidence": "high",
+          "rationale": "Hardcoded OpenAI API key string assigned to a variable and used in Authorization header; matches known 'sk-' format."
+        }
+      ]
+    }
+  ]
+}

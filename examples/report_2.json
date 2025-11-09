@@ -1,0 +1,198 @@
+{
+  "repository": "https://github.com/ucsd-cse110-sp23/cse-110-project-team-7",
+  "commits_scanned": 15,
+  "total_findings": 10,
+  "results": [
+    {
+      "commit_hash": "c42ac8bee3017dc2d3378062cfac2a2bf8d602d5",
+      "commit_message": "#54:  Merge in Clear Prompt History Through Voice Command",
+      "author": "Andrew",
+      "date": "2023-06-08T11:23:21-07:00",
+      "findings": []
+    },
+    {
+      "commit_hash": "845158418504e535c4309e674d5f83db86d8f169",
+      "commit_message": "#53:  Merge in Delete Prompt Through Voice Command",
+      "author": "Andrew",
+      "date": "2023-06-08T11:22:51-07:00",
+      "findings": []
+    },
+    {
+      "commit_hash": "b1324b193235b28fe4caea72da0578293add65b4",
+      "commit_message": "#57:  Merge in Draft Email",
+      "author": "Andrew",
+      "date": "2023-06-08T11:22:27-07:00",
+      "findings": [
+        {
+          "finding_type": "PASSWORD",
+          "file_path": "Unknown",
+          "line_number": null,
+          "snippet": "\"smtp.gmail.com\", \"587\", \"emailpassword\"",
+          "confidence": "medium",
+          "rationale": "A hardcoded password-like string (\"emailpassword\") appears in test code within an EmailData constructor. Even if used as a placeholder, embedding credentials directly in code is risky and may be propagated to production or logs."
+        }
+      ]
+    },
+    {
+      "commit_hash": "d9e84dc72d6a902dab6daf2a0dc4309e8e0171b4",
+      "commit_message": "#58:  Merge in Send Email",
+      "author": "Andrew",
+      "date": "2023-06-08T11:21:46-07:00",
+      "findings": [
+        {
+          "finding_type": "DATABASE_CONNECTION",
+          "file_path": "Makefile",
+          "line_number": null,
+          "snippet": "ENV = MONGO_URI=\"mongodb+srv://alrussell:tuPxiYrr4MKZCZJY@cluster0.jevkxgs.mongodb.net/?retryWrites=true&w=majority\" OPENAI_TOKEN=\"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\"",
+          "confidence": "high",
+          "rationale": "Hardcoded MongoDB Atlas connection string with embedded username and password exposed in version control."
+        },
+        {
+          "finding_type": "API_KEY",
+          "file_path": "Makefile",
+          "line_number": null,
+          "snippet": "OPENAI_TOKEN=\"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\"",
+          "confidence": "high",
+          "rationale": "OpenAI API key present in repository; matches known format starting with \"sk-\" and should not be committed."
+        }
+      ]
+    },
+    {
+      "commit_hash": "511c3045587d48e1eeb4ea58ec140e0b14ca3aab",
+      "commit_message": "#56:  Merge in Setup Email",
+      "author": "Andrew",
+      "date": "2023-06-08T11:21:24-07:00",
+      "findings": []
+    },
+    {
+      "commit_hash": "4248d026aaab6b8c68fa5b34b4a9cef38472419d",
+      "commit_message": "#54: Add more comments, tidy directories",
+      "author": "Andrew",
+      "date": "2023-06-08T10:32:10-07:00",
+      "findings": []
+    },
+    {
+      "commit_hash": "e62284128945f6b324c70aea650ca237d13a8687",
+      "commit_message": "#54: More fixes to email sending",
+      "author": "Andrew",
+      "date": "2023-06-08T01:01:00-07:00",
+      "findings": []
+    },
+    {
+      "commit_hash": "f673bd1bb45db808dcdaa6a2c39367f516ab0ec6",
+      "commit_message": "#54: Overhaul MS2 testing",
+      "author": "Andrew",
+      "date": "2023-06-08T00:30:42-07:00",
+      "findings": []
+    },
+    {
+      "commit_hash": "d3f8018e6ae83ba42201320851bbc79663881704",
+      "commit_message": "#54: Start tests for clear with voice",
+      "author": "Andrew",
+      "date": "2023-06-07T22:09:20-07:00",
+      "findings": []
+    },
+    {
+      "commit_hash": "ee633225c9b9cb539a717dd4a3b941e1f709a84b",
+      "commit_message": "#53: Start tests for delete with voice",
+      "author": "Andrew",
+      "date": "2023-06-07T22:08:47-07:00",
+      "findings": []
+    },
+    {
+      "commit_hash": "20afbb947b54bc7c85b45e3a1b609deff9d83684",
+      "commit_message": "#57: Dummy tests for email drafting",
+      "author": "Andrew",
+      "date": "2023-06-07T22:06:44-07:00",
+      "findings": [
+        {
+          "finding_type": "PASSWORD",
+          "file_path": "SayItAssistantMS2Test.java",
+          "line_number": null,
+          "snippet": "\"smtp.gmail.com\", \"587\", \"emailpassword\")",
+          "confidence": "low",
+          "rationale": "A hardcoded password-like literal (\"emailpassword\") appears in test code alongside SMTP server and port. It likely serves as a placeholder for dummy tests rather than a real credential, but it matches a password pattern and is placed where a password would normally be used."
+        }
+      ]
+    },
+    {
+      "commit_hash": "23c5c0d4a142567b85658868d232b9ba1300e762",
+      "commit_message": "#58: Overhaul email sending",
+      "author": "Andrew",
+      "date": "2023-06-07T21:56:03-07:00",
+      "findings": []
+    },
+    {
+      "commit_hash": "f03bd39f9c058172c298e6405543c8e682090918",
+      "commit_message": "#58: Fix testing for APIHandler",
+      "author": "Andrew",
+      "date": "2023-06-07T16:47:58-07:00",
+      "findings": [
+        {
+          "finding_type": "DATABASE_CONNECTION",
+          "file_path": "Makefile",
+          "line_number": null,
+          "snippet": "MONGO_URI=\"mongodb+srv://alrussell:tuPxiYrr4MKZCZJY@cluster0.jevkxgs.mongodb.net/?retryWrites=true&w=majority\"",
+          "confidence": "high",
+          "rationale": "Hardcoded MongoDB connection string with embedded username and password for MongoDB Atlas. Contains cleartext credentials which should not be committed."
+        },
+        {
+          "finding_type": "API_KEY",
+          "file_path": "Makefile",
+          "line_number": null,
+          "snippet": "OPENAI_TOKEN=\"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\"",
+          "confidence": "high",
+          "rationale": "OpenAI API key committed in code. Matches known OpenAI key format (prefix \"sk-\") and appears to be a live credential."
+        }
+      ]
+    },
+    {
+      "commit_hash": "91bf8c9e5b3f46f4196b670c6ff1897d6f66cb92",
+      "commit_message": "changed OpenAI token",
+      "author": "adhi0331",
+      "date": "2023-06-07T10:05:10-07:00",
+      "findings": [
+        {
+          "finding_type": "API_KEY",
+          "file_path": "Makefile",
+          "line_number": 7,
+          "snippet": "OPENAI_TOKEN=\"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\"",
+          "confidence": "high",
+          "rationale": "Hardcoded OpenAI API key detected; format matches known pattern starting with 'sk-' and appropriate length."
+        },
+        {
+          "finding_type": "API_KEY",
+          "file_path": "Makefile",
+          "line_number": 7,
+          "snippet": "OPENAI_TOKEN=\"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\"",
+          "confidence": "high",
+          "rationale": "Hardcoded OpenAI API key detected; format matches known pattern starting with 'sk-' and appropriate length. Commit message indicates a token change."
+        },
+        {
+          "finding_type": "DATABASE_CONNECTION",
+          "file_path": "Makefile",
+          "line_number": 7,
+          "snippet": "MONGO_URI=\"mongodb+srv://alrussell:tuPxiYrr4MKZCZJY@cluster0.jevkxgs.mongodb.net/?retryWrites=true&w=majority\"",
+          "confidence": "high",
+          "rationale": "MongoDB connection string includes embedded username and password, which are sensitive credentials."
+        }
+      ]
+    },
+    {
+      "commit_hash": "49fd9c755605c20ea0fa028830cb9bd81358bf4e",
+      "commit_message": "added tests",
+      "author": "adhi0331",
+      "date": "2023-06-07T10:04:15-07:00",
+      "findings": [
+        {
+          "finding_type": "PASSWORD",
+          "file_path": "SayItAssistantMS2Test.java",
+          "line_number": null,
+          "snippet": "assertTrue(client.addEmailDetails(\"Helen\", \"Doe\", \"Helen Doe\", \"helen@gmail.com\", \n    \"smtp.gmail.com\", \"587\", \"emailpassword\"));",
+          "confidence": "medium",
+          "rationale": "Hardcoded string literal used as a password in a method call to a parameter named 'password'. Although it appears to be test data and a generic value, it still represents a hardcoded credential-like value."
+        }
+      ]
+    }
+  ]
+}
